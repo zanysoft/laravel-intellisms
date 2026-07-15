@@ -1,0 +1,38 @@
+{
+    "name": "zanysoft/laravel-intellisms",
+    "description": "A Laravel notification channel for sending SMS messages using the IntelliSMS API.",
+    "license": "MIT",
+    "keywords": [
+      "intellisms",
+      "intelli",
+      "intelli sms",
+      "sms",
+      "laravel"
+    ],
+    "authors": [
+      {
+        "name": "ZanySoft",
+        "email": "zanysoft.us@gmail.com"
+      }
+    ],
+    "support": {
+      "email": "zanysoft.us@gmail.com"
+    },
+    "require": {
+      "php": "^8.1",
+      "illuminate/support": "^9.0|^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ZanySoft\\LaravelIntelliSms\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ZanySoft\\LaravelIntelliSms\\IntelliSmsServiceProvider"
+            ]
+        }
+    },
+    "prefer-stable": true
+}
